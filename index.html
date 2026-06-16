@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Encuesta sobre Redes Sociales</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#667eea,#764ba2);
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:20px;
+}
+
+.container{
+width:100%;
+max-width:800px;
+background:white;
+border-radius:25px;
+padding:35px;
+box-shadow:0 15px 35px rgba(0,0,0,.25);
+animation:fadeIn 1s ease;
+}
+
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:translateY(30px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+h1{
+text-align:center;
+color:#5b21b6;
+margin-bottom:10px;
+}
+
+.descripcion{
+text-align:center;
+color:#666;
+margin-bottom:25px;
+}
+
+.campo{
+margin-bottom:20px;
+}
+
+label{
+display:block;
+margin-bottom:8px;
+font-weight:bold;
+color:#333;
+}
+
+input[type="text"],
+input[type="number"]{
+width:100%;
+padding:12px;
+border:2px solid #ddd;
+border-radius:12px;
+font-size:16px;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus{
+outline:none;
+border-color:#764ba2;
+}
+
+.radio-group{
+display:flex;
+gap:20px;
+margin-top:10px;
+}
+
+.radio-group label{
+font-weight:normal;
+}
+
+button{
+width:100%;
+padding:15px;
+background:linear-gradient(135deg,#667eea,#764ba2);
+border:none;
+border-radius:15px;
+color:white;
+font-size:18px;
+font-weight:bold;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.03);
+}
+
+.footer{
+text-align:center;
+margin-top:20px;
+color:#777;
+font-size:14px;
+}
+
+.icon{
+font-size:50px;
+text-align:center;
+margin-bottom:10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="icon">📱</div>
+
+<h1>Encuesta sobre Redes Sociales</h1>
+
+<p class="descripcion">
+Ayúdanos respondiendo esta breve encuesta.
+</p>
+
+<form action="https://formsubmit.co/romangarciajuanito@gmail.com" method="POST">
+
+<input type="hidden" name="_subject" value="Nueva encuesta recibida">
+<input type="hidden" name="_captcha" value="false">
+
+<div class="campo">
+<label>Nombre completo</label>
+<input type="text" name="Nombre_Completo" required>
+</div>
+
+<div class="campo">
+<label>Carrera (o escribe Externo)</label>
+<input type="text" name="Carrera_Externo" required>
+</div>
+
+<div class="campo">
+<label>Edad</label>
+<input type="number" name="Edad" min="10" max="100" required>
+</div>
+
+<div class="campo">
+<label>¿Qué red social utilizas más?</label>
+<input type="text" name="Red_Social" required>
+</div>
+
+<div class="campo">
+<label>¿Cuántas horas al día utilizas las redes sociales?</label>
+<input type="number" name="Horas_Uso" min="0" max="24" required>
+</div>
+
+<div class="campo">
+<label>¿Publicas contenido en redes sociales?</label>
+<div class="radio-group">
+<label><input type="radio" name="Publica" value="Si" required> Sí</label>
+<label><input type="radio" name="Publica" value="No"> No</label>
+</div>
+</div>
+
+<div class="campo">
+<label>¿Sigues cuentas institucionales o educativas?</label>
+<div class="radio-group">
+<label><input type="radio" name="Institucionales" value="Si" required> Sí</label>
+<label><input type="radio" name="Institucionales" value="No"> No</label>
+</div>
+</div>
+
+<div class="campo">
+<label>¿Te consideras un usuario activo en redes sociales?</label>
+<div class="radio-group">
+<label><input type="radio" name="Activo" value="Si" required> Sí</label>
+<label><input type="radio" name="Activo" value="No"> No</label>
+</div>
+</div>
+
+<button type="submit">Enviar Encuesta</button>
+
+</form>
+
+<div class="footer">
+Gracias por participar ❤️
+</div>
+
+</div>
+
+</body>
+</html>
